@@ -45,6 +45,10 @@ TODO: Add a short summary of this module.
   - Args:
     - job_name
     - ...
+- `p6_jenkins_job_create(job_name, ...)`
+  - Args:
+    - job_name
+    - ...
 - `p6_jenkins_job_get(job_name, ...)`
   - Args:
     - job_name
@@ -54,6 +58,10 @@ TODO: Add a short summary of this module.
     - job_name
     - ...
 - `p6_jenkins_jobs_list()`
+- `p6_jenkins_jobs_update(job_name, ...)`
+  - Args:
+    - job_name
+    - ...
 - `p6df::modules::p6jenkins::deps()`
 - `str str = p6_jenkins_prompt_info()`
 
@@ -62,9 +70,11 @@ TODO: Add a short summary of this module.
 ```text
 .
 ├── init.zsh
-└── README.md
+├── README.md
+└── t
+    └── init.t
 
-1 directory, 2 files
+2 directories, 3 files
 ```
 
 ## Author
