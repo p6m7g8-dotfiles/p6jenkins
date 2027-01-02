@@ -111,3 +111,41 @@ p6_jenkins_job_tail() {
 
     p6_jenkins_cli_wrapper console "$job_name" "$@"
 }
+
+######################################################################
+#<
+#
+# Function: p6_jenkins_job_create(job_name, ...)
+#
+#  Args:
+#	job_name -
+#	... -
+#
+#  Reads the job XML from stdin
+#>
+######################################################################
+p6_jenkins_job_create() {
+    local job_name="$1"
+    shift 1
+
+    p6_jenkins_cli_wrapper create-job "$job_name" "$@"
+}
+
+######################################################################
+#<
+#
+# Function: p6_jenkins_jobs_update(job_name, ...)
+#
+#  Args:
+#	job_name -
+#	... -
+#
+#  Reads the job XML from stdin
+#>
+######################################################################
+p6_jenkins_jobs_update() {
+    local job_name="$1"
+    shift 1
+
+    p6_jenkins_cli_wrapper update-job "$job_name" "$@"
+}
